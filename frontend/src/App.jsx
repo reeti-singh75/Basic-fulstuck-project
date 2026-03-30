@@ -24,7 +24,7 @@ function App() {
 
   return (
     <>
-      <h1>chai and full stuck|youtub</h1>
+      <h1>chai and full stuck</h1>
       <p>JOKES:{jokes.length}</p>
 
       {
